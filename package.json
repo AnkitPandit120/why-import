@@ -1,0 +1,20 @@
+{
+  "name": "why-import",
+  "version": "0.1.0",
+  "description": "Explain why the same import resolves in TypeScript and fails in Node.",
+  "type": "module",
+  "bin": { "why-import": "./bin/why-import.js" },
+  "files": ["bin", "lib"],
+  "scripts": { "test": "node --test", "prepublishOnly": "npm test" },
+  "engines": { "node": ">=22" },
+  "repository": { "type": "git", "url": "git+https://github.com/AnkitPandit120/why-import.git" },
+  "bugs": { "url": "https://github.com/AnkitPandit120/why-import/issues" },
+  "homepage": "https://github.com/AnkitPandit120/why-import#readme",
+  "keywords": ["typescript", "nodejs", "esm", "module-resolution", "debugging", "cli"],
+  "license": "MIT",
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org" },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "typescript-legacy": "npm:typescript@5.9.3"
+  }
+}
